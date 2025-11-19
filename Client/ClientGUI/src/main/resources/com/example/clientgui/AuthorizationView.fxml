@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.text.Font?>
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="123.0" prefWidth="228.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.clientgui.AuthorizationController">
+   <children>
+      <Label layoutX="50.0" layoutY="40.0" text="Вход в систему" textFill="#7c35d9">
+         <font>
+            <Font name="Franklin Gothic Medium" size="38.0" />
+         </font>
+      </Label>
+      <Button layoutX="50.0" layoutY="270.0" mnemonicParsing="false" onAction="#onEnter" prefHeight="35.0" prefWidth="110.0"  text="Ввод">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <TextField fx:id="loginInput" layoutX="75.0" layoutY="135.0" prefHeight="26.0" prefWidth="191.0" promptText="Логин">
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor>
+      </TextField>
+      <PasswordField fx:id="passwordInput" layoutX="75.0" layoutY="180.0" prefHeight="26.0" prefWidth="191.0" promptText="Пароль">
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor>
+      </PasswordField>
+      <Label layoutX="170.0" layoutY="305.0" prefHeight="21.0" prefWidth="300.0" text="Не зарегистрированы в системе?" textFill="#6ab2ff">
+         <cursor>
+            <Cursor fx:constant="DEFAULT" />
+         </cursor>
+         <font>
+            <Font name="Franklin Gothic Medium" size="11.0" />
+         </font>
+      </Label>
+      <Button layoutX="200.0" layoutY="270.0" mnemonicParsing="false" onAction="#onRegistration" prefHeight="35.0" prefWidth="110.0" text="Регистрация">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+   </children>
+</AnchorPane>

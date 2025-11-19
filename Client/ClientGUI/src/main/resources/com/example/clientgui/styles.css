@@ -1,0 +1,27 @@
+AnchorPane {
+    -fx-background-color: linear-gradient(from 0% 50% to 100% 50%, #8de3f1, #e388f1, #f49999);
+}
+
+Button{
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 2, 0.5, 0, 1);
+}
+
+Button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0.5, 0, 2);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+Label:hover {
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.02;
+}
+
+TextField:focused{
+    -fx-text-fill: #a000a0;
+}
+
+PasswordField:focused{
+    -fx-text-fill: #a000a0;
+}
+

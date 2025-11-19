@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="166.0" prefWidth="227.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.clientgui.AddEmployeeController">
+    <children>
+        <Label layoutX="40.0" layoutY="15.0" text="Регистрация" textFill="#11aaff">
+            <font>
+                <Font name="Script MT Bold" size="38.0" />
+            </font>
+        </Label>
+        <Label layoutX="93.0" layoutY="43.0" text="Админа" textFill="#55fff0">
+            <font>
+                <Font name="Script MT Bold" size="34.0" />
+            </font>
+        </Label>
+        <Button layoutX="45.0" layoutY="350.0" mnemonicParsing="false" onAction="#onEnter" prefHeight="30.0" prefWidth="90.0" text="Ввод" />
+        <TextField fx:id="lognInput" layoutX="35.0" layoutY="90.0" prefHeight="26.0" prefWidth="250.0" promptText="Логин" />
+        <PasswordField fx:id="passwordInput" layoutX="35.0" layoutY="130.0" prefHeight="26.0" prefWidth="250.0" promptText="Пароль" />
+        <Button layoutX="180.0" layoutY="350.0" mnemonicParsing="false" onAction="#onCancel" prefHeight="30.0" prefWidth="90.0" text="Отмена" />
+        <PasswordField fx:id="repeatPasswordInput" layoutX="35.0" layoutY="170.0" prefHeight="26.0" prefWidth="250.0" promptText="Повторите пароль" />
+        <ComboBox fx:id="comboSex" layoutX="35.0" layoutY="290.0" prefHeight="26.0" prefWidth="250.0" promptText="Пол" />
+        <TextField fx:id="fullNameInput" layoutX="35.0" layoutY="250.0" prefHeight="26.0" prefWidth="250.0" promptText="ФИО" />
+        <TextField fx:id="ageInput" layoutX="35.0" layoutY="210.0" prefHeight="26.0" prefWidth="250.0" promptText="Возраст" />
+    </children>
+</AnchorPane>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.Cursor?>
+<VBox alignment="CENTER" minHeight="400.0" minWidth="800.0" prefHeight="400.0" prefWidth="800.0" spacing="20.0" style="-fx-background-color: #4a78cf;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ServerGui.ServerController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <FlowPane alignment="CENTER" maxWidth="600.0" prefHeight="274.0" prefWidth="760.0" VBox.vgrow="NEVER">
+         <children>
+            <Button fx:id="runServerButton" alignment="CENTER" mnemonicParsing="false" onAction="#onRunServerButtonClick" style="-fx-border-color: #0ff000;" prefHeight="53.0" prefWidth="250.0" text="Запустить сервер">
+               <font>
+                  <Font size="16.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Button fx:id="stopServerButton" alignment="CENTER" disable="true" mnemonicParsing="false" style="-fx-border-color: #cf0080;" onAction="#onStopServerButtonClick" prefHeight="53.0" prefWidth="250.0" text="Остановить сервер">
+               <font>
+                  <Font size="16.0" />
+               </font>
+               <FlowPane.margin>
+                  <Insets left="40.0" />
+               </FlowPane.margin>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </FlowPane>
+
+      <VBox alignment="CENTER" maxWidth="600.0" prefHeight="274.0" prefWidth="760.0" spacing="10.0">
+         <children>
+            <GridPane alignment="CENTER" hgap="10.0" vgap="10.0">
+               <columnConstraints>
+                  <ColumnConstraints halignment="RIGHT" />
+                  <ColumnConstraints halignment="LEFT" />
+               </columnConstraints>
+               <children>
+                  <Label alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="95.0" text="Server IP: " textFill="#e8e8e8" GridPane.rowIndex="0" GridPane.columnIndex="0">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="serverIpLabel" prefHeight="20.0" prefWidth="150.0" textFill="#e8e8e8" GridPane.rowIndex="0" GridPane.columnIndex="1">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+
+                  <Label alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="95.0" text="Server port: " textFill="#e8e8e8" GridPane.rowIndex="1" GridPane.columnIndex="0">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="portLabel" prefHeight="18.0" prefWidth="91.0" textFill="#e8e8e8" GridPane.rowIndex="1" GridPane.columnIndex="1">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+         </children>
+      </VBox>
+
+
+   </children>
+</VBox>
